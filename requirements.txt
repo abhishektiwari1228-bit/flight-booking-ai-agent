@@ -1,0 +1,1 @@
+anthropic>=1.0  # needs Python 3.10+; only required for the CLI and live evals
